@@ -1,0 +1,23 @@
+{
+	"name": "redes-sockets",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"cliente": "ts-node src/cliente.ts",
+		"servidor": "ts-node src/servidor.ts",
+		"gui": "cd src && py gui.py",
+		"udp:servidor": "ts-node src/udp/servidor.ts",
+		"udp:cliente": "ts-node src/udp/cliente.ts",
+		"inventario:servidor": "ts-node src/inventario/servidor.ts",
+		"inventario:cliente": "ts-node src/inventario/cliente.ts"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@types/node": "^24.7.0",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}
